@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Label text="Health : 5/5" name="health-label" style="position: relative; color: rgb(255, 255, 255); height: 25px; font-size: 10px;" />
+    <ui:Label text="Score: 0" name="score-label" style="font-size: 10px; color: rgb(255, 255, 255);" />
+</ui:UXML>
